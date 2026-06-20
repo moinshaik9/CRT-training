@@ -1,0 +1,5 @@
+INFO Server Started
+ERROR Database Failed
+WARNING Low Memory
+INFO User Login
+ERROR Invalid Request
